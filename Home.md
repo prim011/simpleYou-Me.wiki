@@ -52,19 +52,19 @@ Last login: Fri May 8 23:23:03 2020
 pi@miniNAS:~ $ cd .config/lxsession/LXDE-pi/
 ```
 3. Rename autostart_bak to autostart:
-> ```
+```
 pi@miniNAS:~/.config/lxsession/LXDE-pi $ ls
 autostart_bak
 pi@miniNAS:~/.config/lxsession/LXDE-pi $ mv autostart_bak autostart
 ```
 
 4. Reboot:
-> ```
+```
 pi@miniNAS:~/.config/lxsession/LXDE-pi $ sudo reboot
 ```
 the autostart file contains instructions for booting only one application, in our context
 Chromium browser into hangouts, here is how it looks like:
-> ```
+```
 ## start chromium at first
 @chromium --kiosk --disable-session-crashed-bubble --disable-infobars --disable-restore-session-state
 https://hangouts.google.com/
