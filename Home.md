@@ -73,3 +73,14 @@ https://hangouts.google.com/
 
 To revert to the previous setting, with a full Raspbian interface on the back ground, repeat
 the previous steps and at point 3
+
+## Technical Specifications
+Here are the Technical Specifications for the Me&You product:
+¦ Mechanical and Thermal Specifications ¦
+¦ --- ¦
+¦ Form Factor ¦ 20 x 12 x 5 cm (with external case) ¦
+¦ Weight ¦ 650g (net weight with all accessories) ¦
+
+¦ Electrical Specifications¦
+¦ --- ¦ --- ¦
+¦ Cortex-A72 ARMv8 CPUs ¦ Broadcom BCM2711, Quad core Cortex-A72 (ARM v8) 64-bit SoC @ 1.5GHz ¦
