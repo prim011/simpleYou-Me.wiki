@@ -88,3 +88,5 @@ Here are the Technical Specifications for the Me&You product:
 | Cortex-A72 ARMv8 CPUs | Broadcom BCM2711, Quad core Cortex-A72 (ARM v8) 64-bit SoC @ 1.5GHz |
 | x4 FPU | VFPv4; NEON supported |
 | GPU | Broadcom VideoCoreIV @250 MHz OpenGL ES 2.0, (24 GFLOPS) 1080p30 H.264/MPEG-4 AVC high-profile decoder and encoder |
+| RAM | 4GB LPDDR2 SDRAM |
+| OS Applications | Raspbian OS, Chromium, Hangouts Chromium app |
