@@ -76,11 +76,15 @@ the previous steps and at point 3
 
 ## Technical Specifications
 Here are the Technical Specifications for the Me&You product:
-¦ Mechanical and Thermal Specifications ¦
-¦ --- ¦
-¦ Form Factor ¦ 20 x 12 x 5 cm (with external case) ¦
-¦ Weight ¦ 650g (net weight with all accessories) ¦
+### Mechanical and Thermal Specifications 
+| Feature | Comments |
+| --- | --- |
+| Form Factor | 20 x 12 x 5 cm (with external case) |
+| Weight | 650g (net weight with all accessories) |
 
-¦ Electrical Specifications¦
-¦ --- ¦ --- ¦
-¦ Cortex-A72 ARMv8 CPUs ¦ Broadcom BCM2711, Quad core Cortex-A72 (ARM v8) 64-bit SoC @ 1.5GHz ¦
+### Electrical Specifications 
+| Feature | Comments |
+| --- | --- |
+| Cortex-A72 ARMv8 CPUs | Broadcom BCM2711, Quad core Cortex-A72 (ARM v8) 64-bit SoC @ 1.5GHz |
+| x4 FPU | VFPv4; NEON supported |
+| GPU | Broadcom VideoCoreIV @250 MHz OpenGL ES 2.0, (24 GFLOPS) 1080p30 H.264/MPEG-4 AVC high-profile decoder and encoder |
