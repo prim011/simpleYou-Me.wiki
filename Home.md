@@ -75,8 +75,12 @@ context, it would be enough to follow these steps:
 the autostart file contains instructions for booting only one application, in our context
 Chromium browser into hangouts, here is how it looks like:
 > `## start chromium at first`
+
 > `@chromium --kiosk --disable-session-crashed-bubble --disable-infobars --disable-restore-session-state`
+
 > `https://hangouts.google.com/`
+
 > `@unclutter -idle 1 -root`
+
 To revert to the previous setting, with a full Raspbian interface on the back ground, repeat
 the previous steps and at point 3
