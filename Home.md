@@ -89,4 +89,5 @@ Here are the Technical Specifications for the Me&You product:
 | x4 FPU | VFPv4; NEON supported |
 | GPU | Broadcom VideoCoreIV @250 MHz OpenGL ES 2.0, (24 GFLOPS) 1080p30 H.264/MPEG-4 AVC high-profile decoder and encoder |
 | RAM | 4GB LPDDR2 SDRAM |
+| WiFi Connectivity | 2.4GHz and 5GHz WiFi 802.11ac LAN - Aggregate Data Transfer rate 72 Mbps (typical) |
 | OS Applications | Raspbian OS, Chromium, Hangouts Chromium app |
