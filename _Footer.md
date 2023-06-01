@@ -1,3 +1,3 @@
 
 ***
-copyright(R) prim011, all rights reserved
+copyrights(c) prim011, all rights reserved
