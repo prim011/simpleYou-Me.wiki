@@ -14,7 +14,7 @@ Via WiFi over SSH: this method implies to log to the device as pi user,
 which has been configured as superuser.
 
 **IMPORTANT**
-The pi’s password is _test1!_
+The pi’s password is _xxxx_
 
 Here is an example on how to use it, from a Linux command shell, via
 secure communication link:
