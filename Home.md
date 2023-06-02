@@ -3,20 +3,18 @@
 ***
 
 ## Overview
-This product is ideal for portable video conferencing device. It does connect to the
-4G/LTE network for a uplink and downlink and allow the user to run immediately into the
-Google Hangouts conferencing systems. Thanks to its 7 inches touch screen display, the
-device configuration is extremely easy and it has been designed for an non-expert users,
+This product is ideal for portable video conferencing devices. It does connect to the 4G/LTE network for an uplink and downlink and allows the user to run immediately into the Google Hangouts conferencing systems. Thanks to its 7" touchscreen display, the
+device configuration is extremely easy and it has been designed for non-expert users,
 so that they can also enjoy our technology.
 
 ## Accessing the System remotely
-Via WiFi over SSH: this method implies to log to the device as pi user,
-which has been configured as superuser.
+Via WiFi over SSH: this method implies logging into the device as a Pi user,
+which has been configured as a superuser.
 
 **IMPORTANT**
 The pi’s password is _xxxx_
 
-Here is an example on how to use it, from a Linux command shell, via
+Here is an example of how to use it, from a Linux command shell, via
 secure communication link:
 ```
 someone@somewhere:~$ ssh pi@miniNAS
@@ -34,7 +32,7 @@ pi@miniNAS:~ $
 ## Single Application mode
 To enable the device to boot in a single application mode, Hangouts (by Google) in this
 context, it would be enough to follow these steps:
-1. Login to the device remotely via SSH
+1. log in to the device remotely via SSH
 ```
 someone@somewhere:~$ ssh pi@miniNAS
 pi@miniNAS's password:
@@ -65,14 +63,13 @@ pi@miniNAS:~/.config/lxsession/LXDE-pi $ sudo reboot
 the autostart file contains instructions for booting only one application, in our context
 Chromium browser into hangouts, here is how it looks like:
 ```
-## start chromium at first
+## Start chromium at first
 @chromium --kiosk --disable-session-crashed-bubble --disable-infobars --disable-restore-session-state
 https://hangouts.google.com/
 @unclutter -idle 1 -root
 ```
 
-To revert to the previous setting, with a full Raspbian interface on the back ground, repeat
-the previous steps and at point 3
+To revert to the previous setting, with a full Raspbian interface in the background, repeat the previous steps and at point 3
 
 ## Technical Specifications
 Here are the Technical Specifications for the Me&You product:
@@ -85,7 +82,7 @@ Here are the Technical Specifications for the Me&You product:
 ### Electrical Specifications 
 | Feature | Comments |
 | --- | --- |
-| Cortex-A72 ARMv8 CPUs | Broadcom BCM2711, Quad core Cortex-A72 (ARM v8) 64-bit SoC @ 1.5GHz |
+| Cortex-A72 ARMv8 CPUs | Broadcom BCM2711, Quad-core Cortex-A72 (ARM v8) 64-bit SoC @ 1.5GHz |
 | x4 FPU | VFPv4; NEON supported |
 | GPU | Broadcom VideoCoreIV @250 MHz OpenGL ES 2.0, (24 GFLOPS) 1080p30 H.264/MPEG-4 AVC high-profile decoder and encoder |
 | RAM | 4GB LPDDR2 SDRAM |
